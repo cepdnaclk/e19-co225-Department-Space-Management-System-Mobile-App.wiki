@@ -24,25 +24,6 @@ Users have the flexibility to edit their reservations. However, when users attem
 
 The SpaceMaster app offers comprehensive reservation management features. Users can cancel their own reservations, and responsible persons listed in a reservation also have the authority to cancel it. Additionally, users can view reservations for a particular space within a selected duration, ranging from past to future dates. The maximum duration for viewing reservations is set to 30 days.
 
-## Screenshots
-
-Here are some screenshots of the SpaceMaster app:
-
-![Launcher](docs/images/launcher.jpg)
-*Launcher Screen*
-
-![Sign In](docs/images/signin.jpg)
-*Sign In Screen*
-
-![Sign Up](docs/images/signup.jpg)
-*Sign Up Screen*
-
-![Search](docs/images/search.jpg)
-*Search Screen*
-
-![Menu](docs/images/menu.jpg)
-*Menu Screen*
-
 ## Conclusion
 
 The SpaceMaster app simplifies the process of reserving and managing spaces. With its user-friendly interface, real-time availability updates, waiting list management, and robust reservation features, it's an indispensable tool for efficient space utilization in any organization.
