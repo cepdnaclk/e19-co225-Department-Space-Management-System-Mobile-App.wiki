@@ -1,7 +1,7 @@
 <h2 align="center">Department Space Management System Mobile App</h2>
-<h1 align="center"><img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/spacemaster.png" width="700" height="100">
-</h1>
-<h4 align="justify">SpaceMaster is a comprehensive app designed to simplify the management and utilization of available spaces within an organization. With real-time information and user-friendly features, SpaceMaster empowers users to efficiently reserve and access various spaces, such as conference rooms, meeting areas, workstations, and shared facilities. With its intuitive interface and powerful features, SpaceMaster streamlines space management, enhances collaboration, and optimizes resource allocation within organizations, ultimately improving productivity and efficiency.</h4>
+<p align="center"><img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/spacemaster.png" width="700" height="100">
+</p>
+<p align="justify"><b>SpaceMaster is a comprehensive app designed to simplify the management and utilization of available spaces within an organization. With real-time information and user-friendly features, SpaceMaster empowers users to efficiently reserve and access various spaces, such as conference rooms, meeting areas, workstations, and shared facilities. With its intuitive interface and powerful features, SpaceMaster streamlines space management, enhances collaboration, and optimizes resource allocation within organizations, ultimately improving productivity and efficiency.</b></p>
 <p>Note: This app supports the android versions 7.0 afterwards.</p>
 <p> </p>
 <p align="center"><img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/logo.png" width="66" height="66"> <img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/android.jpg" width="250" height="60"></p>
