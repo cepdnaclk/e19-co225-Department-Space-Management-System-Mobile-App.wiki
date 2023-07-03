@@ -1,10 +1,10 @@
+<h2 align="center">Department Space Management System Mobile App</h2>
 <h1 align="center"><img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/spacemaster.png" width="700" height="100">
 </h1>
-<h2>Demo</h2>
 <h4 align="justify">SpaceMaster is a comprehensive app designed to simplify the management and utilization of available spaces within an organization. With real-time information and user-friendly features, SpaceMaster empowers users to efficiently reserve and access various spaces, such as conference rooms, meeting areas, workstations, and shared facilities. With its intuitive interface and powerful features, SpaceMaster streamlines space management, enhances collaboration, and optimizes resource allocation within organizations, ultimately improving productivity and efficiency.</h4>
 <p>Note: This app supports the android versions 7.0 afterwards.</p>
 <p> </p>
-<p align="center"><img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/logo.png" width="66" height="66"> <img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/android.jpg" width="170" height="66"></p>
+<p align="center"><img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/logo.png" width="66" height="66"> <img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/android.jpg" width="250" height="60"></p>
 
 ## The App
 
@@ -74,6 +74,10 @@ The app's real-time information, such as available spaces, reservations, and use
 Firebase Cloud Storage is utilized to securely store images related to available spaces, user profile pictures, and other file attachments. This ensures that the app can efficiently manage and retrieve media assets as needed.</p>
 <p>
 <img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/buildingblocks.png" width="865" height=400>
+</p>
+<p>
+<img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/androidstudio.jpg" width="100" height=100> 
+<img src="https://github.com/EshanJayasundara/e19-co225-Department-Space-Management-System-Mobile-App/blob/main/docs/images/firebase.png" width="100" height=100>
 </p>
 
 
